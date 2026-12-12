@@ -106,13 +106,13 @@ li button:hover {
   background: #c53030;
 }
  
-/* Estilo da tarefa concluída */
+
 .concluida {
   text-decoration: line-through;
   color: #a0aec0;
 }
  
-/* Mensagem de lista vazia */
+
 .vazio {
   justify-content: center;
   color: #718096;
