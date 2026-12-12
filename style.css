@@ -2,19 +2,123 @@ body {
     background-color: rgb(255, 225, 230);
 }
 
+.concluida {
+    text-decoration: line-through;
+}
+
+* {
+  box-sizing: border-box;
+}
+ 
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+  background: #eef1f6;
+  font-family: Arial, Helvetica, sans-serif;
+}
+ 
 .coiso {
 background-color: pink;
 justify-self: center;
 border-radius: 30px;
 margin-top: 100px;
 padding: 30px;
-width: 300px;
+width: 100%;
+max-width: 420px;
+background: #f7c0c0;
+box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
 }
-
+ 
+h1 {
+  margin: 0 0 20px;
+  font-size: 22px;
+  text-align: center;
+  color: #2d3748;
+}
+ 
+form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+ 
+input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 15px;
+}
+ 
+input[type="text"]:focus {
+  outline: none;
+  border-color: #4a6cf7;
+}
+ 
+button[type="submit"] {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #4a6cf7;
+  color: #ffffff;
+  font-size: 15px;
+  cursor: pointer;
+}
+ 
+button[type="submit"]:hover {
+  background: #3b57d1;
+}
+ 
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+ 
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 8px;
+  border-bottom: 1px solid #e2e8f0;
+}
+ 
+li span {
+  flex: 1;
+  color: #2d3748;
+  word-break: break-word;
+}
+ 
+li button {
+  border: none;
+  background: #e53e3e;
+  color: #ffffff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+ 
+li button:hover {
+  background: #c53030;
+}
+ 
+/* Estilo da tarefa concluída */
 .concluida {
-    text-decoration: line-through;
+  text-decoration: line-through;
+  color: #a0aec0;
 }
-
+ 
+/* Mensagem de lista vazia */
+.vazio {
+  justify-content: center;
+  color: #718096;
+  border-bottom: none;
+}
+ 
 
 
 
